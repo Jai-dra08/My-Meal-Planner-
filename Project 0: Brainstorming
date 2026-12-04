@@ -1,0 +1,460 @@
+Final Project: Pick a Project
+Computer Science - Week 10
+Oct 3, 2026 - Version 0.0.2
+Please make sure to your UD email AND name is below. Unless your UD emails are included in this table, then you will not earn any points for this assignment when it is graded! Every person should submit their own individual worksheet.
+
+Talk about each of the questions with a friend or our LLM (or both), but make sure the words you enter below are yours (with the obvious exceptions notwithstanding). Brainstorming is best done in full sentences, and the main goal here is brainstorming. It's worth reviewing the information in this series of pages in the Drafter documentation to gain a better understanding of the process.
+
+Role
+Name
+Email
+Developer (You)
+Jailen Drayton
+jaimdra@udel.edu
+Friend (optional)
+
+
+
+
+
+
+Part 1: The Goal & Prior Implementations
+Identify the Goal: What specific goal are you trying to address? Think about your passions, hobbies, and academic interests. The latter are an excellent candidate to focus on. Some majors have suggestions listed below: these were provided by faculty in those departments. Other majors could consider a focus tied to a big final assignment in one of their recent courses in their major. 
+Biomedical Engineering majors may consider one of the following: 
+If you have started (or completed) the Cell/Tissue Design final project in BMEG100, design an organoid, which involves combining a cell type, biomaterial, and testing method. Have the website include a description and diagram of your design concept, a testing method, a needs statement, and an impact statement relevant to their organoid. Also include a link to a paper that supports your idea and a paragraph describing how that paper supports your design concept.
+Otherwise, create a website related to your BMEG100 Lab Report 1, Cytoskeletal and Nuclear Staining Lab Report Guidelines, linked here (University of Delaware account required to access).
+Chemistry and Chemical Engineering majors may consider creating an automated chemistry assistant that takes balanced reaction equations, starting reactant masses, and a harvested product amount to determine the limiting reactant, theoretical yield, and percent yield based on principles from Chemistry 2e (OpenStax) — Chapter 4: Chemical Reactions and Stoichiometry. To avoid manually compiling atomic mass tables or writing custom string tokenizers, use the ChemPy library to parse molecular formulas into exact molecular weights and verify reaction stoichiometry against compound data from the NIH PubChem Database. The program outputs an organized breakdown of limiting reagent status, product yields, and remaining masses of unreacted species. Also use the heat of the reaction to determine if it is exothermic or endothermic, and compute the heat flow per mole of the product.
+Majors in the Electric & Computer Engineering department may consider a steganography project that hides messages in images, and then retrieves those messages from uploaded images. 
+Mechanical Engineering majors may consider a project that somehow uses both the NumPy and SciPy Python libraries. 
+Creating accurate meal plans for diets based on specifics such as bulking,weight loss,etc
+
+
+Prior Implementations: Search the internet. What existing tools or websites currently attempt to address it?
+eatthismuch.com is a good example of this goal being addressed through a website
+
+
+Your Implementation: Briefly describe the legitimate purpose or functionality of your site. How would you want this web application to be used?
+The purpose of my site is to give people a way to find accurate meal plans akin to their budget,dietary restrictions,or even personal goals
+
+
+Part 2: The Input-Process-Output (IPO) Model
+Think about the fundamental flow of your program.
+The Core Goal: Every program has three main phases: taking input, processing data, and presenting output. In one sentence, what is the ultimate goal your program will accomplish for the user? Be specific and use CS1 concepts.
+My program will take in given data,connect that data to related sections of prices,foods,and benefits, and then print out the recommended meals that will best benefit their budget,diet,and reasoning
+
+
+
+Input: What specific information will the user need to provide to your program? (e.g., a city name, a numerical budget, a list of hobbies).
+Dietary Restrictions,Personal Use Reasoning and Personal Budget
+
+
+
+Processing: At a high level, how will the computer manipulate or evaluate that data? (e.g., calculate the average, filter out options that are too expensive, compare the input against a database).
+It will use the inputted budget and find specific dietary options within that budget range to preserve the user’s financial limit while still finding good meal plan options 
+
+
+
+Output: What will the user get back? (e.g., a recommendation, a calculated safety factor, a formatted schedule).
+The user will receive a list of recommended meals based on their inputted specifications
+
+
+
+Part 3: Data Abstraction
+Identify the "nouns" of your problem.
+Representing Reality: Abstraction is the process of representing the real world inside a computer by ignoring unnecessary details. What are the core "things" (nouns) your program needs to track? (e.g., If building a recipe app, the nouns are "Recipe" and "Ingredient").
+“Budget”,”Diet Type”,and “Personal Goal”
+
+
+
+Identifying Properties: For the most important "thing" you listed above, what 3 to 4 specific details do you actually need to solve your problem, and what details will you abstract away?
+Details I need: (e.g., Ingredient name, weight, cost)
+Details I will ignore: (e.g., Ingredient color, brand, expiration date)
+Details I need:Budget Range,Specific Dietary Restrictions and Proper Food Choices,Personal Goal for Searching,Preferred ingredients
+
+Details I will ignore: Exact Funds,Personal Information
+
+
+Part 4: Challenges, AI Strategy, & Goals
+Difficulties: What parts of this project seem the most difficult or technically complex?
+The page information and successful Drafter functionality
+
+
+Coding Strategy: If you will be using an LLM to help code, how will you ensure you understand the generated code and avoid "hallucinations" or "shallow learning" (copying without understanding)? If you won't be using an LLM to help code, this project might take about 4 hours a week to complete, so list each of the days and times in which you work on the project. 
+I will spend about 2 hours a night on the project sections during Mondays and Wednesdays,and about 1-2 hours on Weekend days if necessary or if I need to do some revising for any reason
+
+
+Goals: What is your ultimate goal for this project? (e.g., Impress the graders with a creative UI, build something I can use in my other classes, learn Drafter deeply).
+Gain a better understanding of the ins and outs of Drafter during the process of completing this project’s goal
+
+
+Part 5: Research & Brainstorming Conversation
+Have a conversation with a Generative AI tool (like ChatGPT or Claude) OR a friend about your project idea. Do not ask for code. Instead, use the AI/friend as a sounding board to research your problem.
+The Initial Prompt/Question: Ask the AI or your friend to help you brainstorm. (e.g., "I want to build a simple web tool to help students track their study hours. What are 3 common problems students face when tracking their time, and what are 3 simple features a basic tool should have?"). Paste your prompt below:
+I wish to build a simple website/web tool to find proper meal plans for any kind of specific meal details
+
+
+
+The Response: Briefly summarize the best ideas the AI or your friend suggested. What existing solutions or prior apps did they mention?
+The AI recommended sections based around meal types(breakfast,lunch,dinner),dietary preferences,budget filters,and a couple more ideas related to meal planning as well as a sample of what it might look like(Website name,sample survey sections,etc).The AI didn’t mention any prior apps or anything of the sort when given the prompt
+
+
+
+The Pushback: You must reply to the AI/friend to narrow the scope when it's over-ambitious. Pick the most complex feature they suggested and explain why it is too complicated for an  introductory programming project. Ask them for a simpler alternative. Paste your response here:
+The most complex feature would be the user-entered preferences due to the amount of selections that have to be inputted and checked through the system’s code/programming.
+
+
+
+
+
+Reflection: Based on this conversation, how has your project idea changed or become more focused?
+My program has been only altered in a format sense rather than completely
+
+
+Part 6: Resource Planning
+What resources will you use if you get stuck? 
+Office Hours,Discord assistance channels,or TA assistance after or during class if possible
+
+
+If your LLM provides code that causes a Drafter or Bakery error, or if you run into a problem during deployment, what is your step-by-step debugging plan to resolve it?
+I plan to look through everything that may be causing said error and then I will make use of office hours or TA assistance to help me figure out what else could be causing the error if I fail to find it myself
+
+
+
+Part 7: LLM Conversation
+If you used an LLM in any part of this work, copy and paste every part of that conversation below. Otherwise, you may be given a zero for the assignment. Obviously, these words will not all be yours, and this is the exception to the requirement at the top of this assignment that all responses be in your own words. If you did not use an LLM to assist you in this assignment, simply say so below.
+
+I wish to build a simple website/web tool to find proper meal plans for any kind of specific meal details
+That's a great idea for your CS1 final project! I would recommend building a Meal Planner & Food Recommendation Tool using Drafter.
+The goal would be to let users enter their meal preferences and receive meal recommendations that match their needs.
+The key is to make it useful without making it too complicated for a three-week introductory programming project.
+1. Your website idea
+
+
+
+MealMatch
+Suggested project concept
+Find meals that fit your lifestyle, preferences, and budget.
+Users enter information about what kind of food they want, and the website recommends meals that fit their criteria.
+2. Features I recommend
+Here are some features you could implement:
+Feature
+What it does
+Difficulty
+Meal type
+Breakfast, lunch, dinner, snacks
+Easy
+Dietary preferences
+Vegetarian, vegan, high-protein, etc.
+Easy
+Budget filter
+Find meals under a certain price
+Easy
+Calorie range
+Filter meals by calories
+Easy
+Ingredient preferences
+Select ingredients to include or avoid
+Medium
+Meal recommendations
+Display matching meals
+Easy
+Weekly meal planner
+Organize meals across seven days
+Medium
+Nutrition information
+Display calories, protein, carbs, and fat
+Medium
+
+My recommendation is to start with the first six features. You can add the weekly planner if you have time.
+3. How the website would work
+Here is an example of the user experience.
+MealMatch
+Tell us what you're looking for!
+1. What meal are you looking for?
+Breakfast
+Lunch
+Dinner
+Snack
+2. What is your dietary preference?
+No restrictions
+Vegetarian
+Vegan
+High protein
+Low carb
+3. What's your budget per meal?
+$5 or less
+$10 or less
+$15 or less
+$20 or less
+4. Maximum calories
+300 calories
+500 calories
+700 calories
+No strict limit (1000)
+5. Ingredients you want to avoid
+Prototype of the proposed website interface, not a live meal database.
+4. How to build it using Drafter
+Since Drafter runs Python in the browser through Pyodide and doesn't require a backend, I recommend using a small collection of meals stored directly in your Python code.
+For example, you could represent meals using dictionaries:
+meals = [
+   {
+       "name": "Chicken Rice Bowl",
+       "type": "Dinner",
+       "diet": "High protein",
+       "price": 8,
+       "calories": 450,
+       "ingredients": ["chicken", "rice", "broccoli"]
+   },
+   {
+       "name": "Veggie Wrap",
+       "type": "Lunch",
+       "diet": "Vegetarian",
+       "price": 6,
+       "calories": 350,
+       "ingredients": ["lettuce", "tomato", "cheese"]
+   }
+]
+Your program would:
+Collect the user's meal preferences.
+Loop through the meal list.
+Check whether each meal matches the user's preferences.
+Filter out meals that exceed their budget or calorie limit.
+Display the matching meals.
+This is very achievable with basic Python concepts such as:
+Variables
+Lists and dictionaries
+Functions
+Loops
+If/else statements
+String comparisons
+5. Your IPO model
+This is especially important for your project worksheet.
+IPO stage
+MealMatch
+Input
+Meal type, dietary preference, budget, calorie limit, ingredients to avoid
+Processing
+Compare user preferences against stored meal information and filter matching meals
+Output
+A list of recommended meals with prices, calories, ingredients, and nutrition information
+
+Core goal: Create a website that recommends meals based on a user's dietary preferences, budget, meal type, and nutritional requirements.
+6. Important limitations and opportunities
+I would avoid trying to build a fully AI-powered nutrition system.
+Instead:
+Use a predefined meal database: Start with 20–30 meals.
+Use Python filtering: Match meals to user preferences.
+Use localStorage: Optionally save favorite meals or a weekly meal plan.
+Use images: Add pictures of recommended meals to improve the interface.
+Avoid live nutritional APIs: They add complexity and may require API keys or networking that can be difficult to manage in Drafter.
+Also, make clear that calorie and nutrition values are estimates, and that the recommendations aren't medical or personalized clinical dietary advice.
+7. Let's narrow down your project idea
+One important decision will determine how we design the rest of your application:
+What do you envision MealMatch primarily doing?
+A. What's the main purpose?
+Recommend individual meals based on preferences
+Create a full-day meal plan (breakfast, lunch, dinner)
+Create a complete seven-day meal plan
+Find recipes based on ingredients the user already has
+B. Who should the application serve?
+Everyone with different food preferences
+College students looking for affordable meals
+People interested in fitness and nutrition
+People who want quick and easy meals
+Once we settle on these choices, we can develop your actual project pitch worksheet, including all six parts of the assignment you uploaded.
+Can you respond without giving code?
+Absolutely! I'll keep everything code-free and focus on helping you plan and develop your project idea.
+For your MealMatch website, I can help you with:
+Project concept: Define what your website will accomplish.
+Features: Decide what users can do on the website.
+Website design: Plan the pages, layout, buttons, and user experience.
+Input-Process-Output: Explain how information moves through your application.
+Data abstraction: Identify the important information your program needs to manage.
+Technical planning: Explain how to implement your ideas using Drafter and basic Python concepts, without writing code.
+Project worksheet: Help complete all six parts of your CS1 project proposal.
+I'll also make sure the ideas stay realistic for a three-week introductory programming project.
+We'll focus on planning, brainstorming, and understanding—not generating code.
+This might also interest you.
+I wish to build a simple website/web tool to find proper meal plans for any kind of specific meal details DO NOT GIVE CODE!
+I think this is a strong idea for your CS1 final project. Let's develop it into a realistic website concept while keeping everything completely code-free.
+Project concept: MealMatch – Personalized Meal Planner
+
+
+
+MealMatch is a website that helps users discover meals and meal plans based on their specific preferences, dietary needs, ingredients, budget, and nutritional goals.
+The main purpose is to make finding suitable meals easier without requiring users to search through hundreds of recipes.
+1. The problem your website solves
+People often struggle to find meals that match all their requirements.
+For example:
+Someone wants high-protein meals but doesn't know what to cook.
+A college student needs affordable meals.
+Someone is vegetarian and wants more meal variety.
+Someone wants meals that take less than 20 minutes to prepare.
+Someone has specific ingredients they want to use or avoid.
+Someone wants to organize breakfast, lunch, and dinner for an entire week.
+Your website would bring these preferences together in one place.
+2. Features your website could have
+Here are the features I would consider.
+
+1. Meal preferences
+Users select breakfast, lunch, dinner, or snacks and specify what kind of food they want.
+
+2. Dietary preferences
+Users select vegetarian, vegan, high-protein, low-carb, or other dietary preferences.
+
+3. Budget selection
+Users enter how much they want to spend per meal.
+
+4. Ingredient selection
+Users specify ingredients they like, have available, or want to avoid.
+
+5. Meal plan generator
+The website recommends meals matching the user's selections, potentially organizing them into a daily or weekly plan.
+
+6. Recipe details
+Each recommendation includes ingredients, estimated preparation time, calories, and cooking instructions.
+3. How a user would interact with the website
+I envision the following experience:
+MealMatch
+Your preferences. Your meals. Your plan.
+
+Find meals that fit your lifestyle.
+Choose your preferences and discover meals that work for you.
+Meal type
+Breakfast, lunch, dinner
+Diet
+Vegan, vegetarian, etc.
+Budget
+Your spending limit
+Preparation time
+Quick or elaborate meals
+Conceptual design of the proposed homepage.
+The user would then receive a collection of matching meal recommendations.
+4. What information would your program need?
+Your website could organize information into two main categories.
+User information
+Preferred meal type
+Dietary preference
+Budget
+Maximum preparation time
+Calorie preference
+Ingredients to include or avoid
+Meal information
+Meal name
+Meal category
+Ingredients
+Estimated cost
+Calories
+Preparation time
+Dietary category
+Cooking instructions
+This gives your program enough information to compare user preferences with available meals.
+5. How the recommendation system would work
+The basic process would be:
+User enters meal preferences
+Diet, budget, ingredients, calories, time
+Website evaluates preferences
+Compares preferences with stored meal information
+Filters matching meals
+Removes meals that do not meet requirements
+Displays meal recommendations
+Matching meals, ingredients, costs, and instructions
+This is particularly suitable for Drafter because the recommendation process can be based on Python lists, dictionaries, loops, conditions, and functions.
+6. Keeping the project realistic for CS1
+I recommend dividing your project into two levels.
+Essential features
+Optional features
+Meal preference selection
+Weekly meal calendar
+Dietary filters
+Favorite meals
+Budget filtering
+Shopping list
+Ingredient filtering
+Meal images
+Meal recommendations
+Nutrition charts
+Recipe information
+Saved meal plans
+
+Since Drafter has no backend or database, you can begin with a predefined collection of approximately 20–30 meals stored in your application. You can optionally use browser local storage to remember user preferences or favorites.
+I would avoid live AI recipe generation, user accounts, and external nutrition databases for the initial version.
+7. Let's determine exactly what you want to build
+There is one important distinction: finding a single meal and generating a complete meal plan are two different project goals.
+Which direction best describes your vision?
+1. What should MealMatch generate?
+Individual meal recommendations
+Complete daily and weekly meal plans
+Both individual meals and complete plans
+Recipes based on ingredients available at home
+2. Who is your target audience?
+Everyone
+College students
+Fitness and health enthusiasts
+People with specific dietary restrictions
+3. Which details should the website prioritize?
+Select as many as you want.
+Dietary restrictions
+Budget
+Ingredients available
+Calories and nutrition
+Preparation time
+Fitness goals
+Food preferences
+Once we establish these details, we can turn your idea into a complete project proposal using the exact sections of your CS1 assignment.
+For the meal planner tool, a free AI website builder can help draft pages.
+Can you simplify the most complex aspect of this example?
+Absolutely! I recommend simplifying the meal recommendation system, since that is the most technically complex part of your MealMatch idea.
+Original complex idea
+The website considers multiple factors simultaneously, including:
+Dietary restrictions
+Calorie requirements
+Nutritional goals
+Budget
+Available ingredients
+Preparation time
+It then attempts to generate a personalized meal plan.
+This could become complicated for a CS1 project because there are many conditions to evaluate.
+Simplified alternative: Basic Meal Matching
+Instead of generating completely personalized meal plans, have users select just three preferences:
+Meal type: Breakfast, lunch, or dinner.
+Dietary preference: Regular, vegetarian, or vegan.
+Budget: Low, medium, or high.
+The website then searches a predefined collection of meals and displays the ones that match.
+Example
+A user selects:
+Meal preferences
+Meal type
+Dinner
+Diet
+Vegetarian
+Budget
+Low
+Matching meals
+
+Vegetable Rice Bowl
+Vegetarian · Budget-friendly
+
+Bean Burrito
+Vegetarian · Budget-friendly
+Why this is better for your project
+Uses basic Python concepts.
+Requires only a small predefined meal collection.
+Avoids complicated nutrition calculations.
+Does not require an external API or database.
+Is realistic to complete in three weeks.
+My recommendation
+Keep the main functionality simple: users enter preferences, and MealMatch finds meals that match them.
+You can still display ingredients, calories, estimated prices, and cooking instructions without using those details in the matching process.
+This gives you a useful website while keeping the programming manageable for your CS1 course.
+For building the meal planner web tool, here’s one app-building platform option.
+Ads do not influence the answers you get from ChatGPT. Your chats stay private. Learn about ads and personalization
+
+
+
+
+
+Part 8: Submit
+In Google docs, with this document open, please click on File > Download > Microsoft Word (.docx), and make sure you put that download somewhere you can find it again. Then, upload it to the Canvas assignment about selecting or brainstorming your final project. 
+
+When you're done with this assignment, review this page of the Drafter documentation to better prepare for the next step.
